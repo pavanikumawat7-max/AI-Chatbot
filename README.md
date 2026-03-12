@@ -1,4 +1,4 @@
-# AI Chat Application
+# AI ChatBot
 
 This project is a full stack AI chat application.
 
